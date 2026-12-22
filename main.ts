@@ -15,5 +15,5 @@ for (const post of posts) {
   if (seen.has(post)) throw new Error(`duplicate ${post}`);
   seen.add(post);
 }
-console.log(`validated ${posts.length} unique Boost 1221 posts`);
-for (const post of posts) console.log(post);
+console.log(`validated ${posts.length} unique Boost 1221 posts by @FazeaNiki71764`);
+for (const [index, post] of posts.entries()) console.log(`${index + 1}. ${post}`);
